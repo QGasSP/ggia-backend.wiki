@@ -2,7 +2,7 @@
 
 ## GET
 
-```[/calc/emission](#get-calcemission)```
+[/calc/emission](#get-calcemission)
 
 ### GET /calc/emission
 
@@ -12,8 +12,8 @@ Get information about CO2 emission for given values
 ```json
 {
   "country": "CountryName"
-  "year": 0000
-  "population": 0000
+  "year": 0
+  "population": 0
 }
 ```
 
@@ -25,7 +25,6 @@ Get information about CO2 emission for given values
 
 #### Response
 ```json
-// For any request
 {
     "Inland waterways freight": 0.0,
     "Metro": 0.0,
