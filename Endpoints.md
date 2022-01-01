@@ -2,7 +2,7 @@
 
 ## GET
 
-```[/calc/emission](#get-calc-emission)```
+```[/calc/emission](#get-calcemission)```
 
 ### GET /calc/emission
 
