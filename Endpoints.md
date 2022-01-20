@@ -26,14 +26,14 @@ Get information about CO2 emission for given values
 #### Response
 ```json
 {
-    "Inland waterways freight": 0.0,
-    "Metro": 0.0,
-    "Motor coaches, buses and trolley buses": 0.0,
-    "Passenger cars": 0.0,
-    "Passenger trains": 0.0,
-    "Rail freight": 0.0,
-    "Road freight": 0.0,
-    "Tram, light train": 0.0,
-    "total": 0.0
+    "bus": 0.0,
+    "car": 0.0,
+    "metro": 0.0,
+    "rail_transport": 0.0,
+    "road_transport": 0.0,
+    "total": 0.0,
+    "train": 0.0,
+    "tram": 0.0,
+    "waterways_transport": 0.0
 }
 ```
