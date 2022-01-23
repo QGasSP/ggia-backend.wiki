@@ -6,7 +6,7 @@
 [/api/v1/calculate/transport](#get-post-apiv1calculatetransport)
 
 ### GET POST /calc/emission
-> **Deprecated**
+> **Note: This endpoint is deprecated**
 
 Get information about CO2 emission for given values
 
