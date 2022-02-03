@@ -142,7 +142,7 @@ _Note: this is just example data._
             "waterways_transport": 0.0005002499999999999,
             "total": 1.8174991725078748
         },
-        "baseline_yearly_projections": {
+        "U1_baseline_yearly_projections": {
             "bus": {
                 "2022": 0.05599904523217246,
                 "2023": 0.055887604346138285,
@@ -423,7 +423,7 @@ _Note: this is just example data._
                 "2050": 21000
             }
         },
-        "new_residents_yearly_projections": {
+        "U2_new_residents_yearly_projections": {
             "bus": {
                 "2022": 0.05599904523217246,
                 "2023": 0.055887604346138285,
@@ -704,7 +704,7 @@ _Note: this is just example data._
                 "2050": 21000
             }
         },
-        "policy_impact_yearly_projections": {
+        "U3_policy_impact_yearly_projections": {
             "bus": {
                 "2022": 0.05599904523217246,
                 "2023": 0.055887604346138285,
