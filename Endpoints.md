@@ -25,7 +25,7 @@ Get information about CO2 emissions and yearly projections for given values
             "settlement_area_width": 100,
             "settlement_area_length": 100
         },
-        "U1.3 Non-residential and freight": {
+        "U1.3_non_residential_and_freight": {
             "non_residential_road_transport_intensity": 0.25,
             "freight_transport_road_intensity": 1.0,
             "freight_transport_rail_intensity": 2.5,
