@@ -14,7 +14,7 @@ Get information about CO2 emissions and yearly projections for given values
     "year": 2022,
     "population": 21000,
     "U1_baseline_settlements": {
-        "U1.1_baseline_settlement_type": {
+        "U1-1_baseline_settlement_type": {
             "baseline_settlement_type_metropolitan_center": 20.0,
             "baseline_settlement_type_city": 20.0,
             "baseline_settlement_type_town": 20.0,
