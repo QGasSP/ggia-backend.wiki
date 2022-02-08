@@ -10,107 +10,28 @@ Get information about CO2 emissions and yearly projections for given values
 
 ```json
 {
-    "country": "Finland",
-    "year": 2022,
-    "population": 21000,
-    "U1_baseline_settlements": {
-        "U1.1_baseline_settlement_type": {
-            "baseline_settlement_type_metropolitan_center": 20.0,
-            "baseline_settlement_type_city": 20.0,
-            "baseline_settlement_type_town": 20.0,
-            "baseline_settlement_type_suburban": 20.0,
-            "baseline_settlement_type_rural": 20.0
-        },
-        "U1.2_current_settlement_area": {
-            "settlement_area_width": 100,
-            "settlement_area_length": 100
-        },
-        "U1.3_non_residential_and_freight": {
-            "non_residential_road_transport_intensity": 0.25,
-            "freight_transport_road_intensity": 1.0,
-            "freight_transport_rail_intensity": 2.5,
-            "freight_transport_inland_waterways_intensity": 0.25
-        },
-        "U1.4_metro": 0.0,
-        "U1.5_tram": 100.0
-    },
-    "U2_new_residents": {
-        "U2.1_new_residents": {
-            "number_of_new_residents": 10000,
-            "new_residents_start_year": 2023,
-            "new_residents_end_year": 2033
-        },
-        "U2.2_new_residents_settlement_distribution": {
-            "new_settlement_type_metropolitan_center": 20.0,
-            "new_settlement_type_city": 20.0,
-            "new_settlement_type_town": 20.0,
-            "new_settlement_type_suburban": 20.0,
-            "new_settlement_type_rural": 20.0
+    "baseline": {
+        "country": "Finland",
+        "year": 2022,
+        "population": 15000,
+        "settlementDistribution": {
+            "metropolitanCenter": 0.0, 
+            "urban": 50, 
+            "suburban": 50, 
+            "town": 0.0, 
+            "rural": 0.0
         }
     },
-    "U3_policy_quantification": {
-        "U3.1_passenger_mobility": {
-            "change_in_mobility": -5,
-            "passenger_mobility_area_affected_percentage": 50,
-            "new_residents_start_year": 2023,
-            "new_residents_end_year": 2033
-        },
-        "U3.2_freight_transport": {
-            "change_in_freight_transport": -5,
-            "freight_change_start_year": 2025,
-            "freight_end_year": 2030
-        },
-        "U3.3_passenger_transport_modal_split": { // I'm undecided if we need nesting here or not
-            "passenger_transport_mode": {
-                "bus_percentage": 15,
-                "tram_and_metro_percentage": 20,
-                "train_percentage": 25,
-                "car_percentage": 40 // not supplied by the user because it's automatically calculated; = 1 - bus - tram_and_metro - train
-            },
-            "passenger_transport_area_affected_percentage": 15,
-            "passenger_transport_start_year": 2023,
-            "passenger_transport_end_year": 2033
-        },
-        "U3.4_freight_transport_modal_split": { // I'm undecided if we need nesting here or not
-            "freight_transport_mode": {
-                "rail_percentage": 15,
-                "inland_waterways_percentage": 20,
-                "road_percentage": 65 // not supplied by the user because it's automatically calculated; = 1 - rail - inland_waterways
-            },
-            "passenger_transport_start_year": 2023,
-            "passenger_transport_end_year": 2033
-        },        
-        "U3.5_bus_transport_modal_split": { // I'm undecided if we need nesting here or not
-            "bus_fuel_type": {
-                "petrol_percentage": 15,
-                "lpg_percentage": 20,
-                "cng_percentage": 10,
-                "electricity_percentage": 25,
-                "diesel_percentage": 30 // not supplied by the user because it's automatically calculated; = 1 - petrol - lpg - cng - electricity
-            },
-            "bus_transport_area_affected_percentage": 15,
-            "bus_transport_start_year": 2023,
-            "bus_transport_end_year": 2033
-        },
-        "U3.6_car_fuel_type": {
-            "car_fuel_lpg_percentage": 5,
-            "car_fuel_cng_percentage": 5,
-            "car_fuel_alt_energy_biomethane_percentage": 5,
-            "car_fuel_hybrid_elec_petrol_percentage": 5,
-            "car_fuel_plug_in_hybrid_petrol_electric_percentage": 5,
-            "car_fuel_hybrid_diesel_electric_percentage": 5,
-            "car_fuel_plug_in_hybrid_diesel_electric_percentage": 5,
-            "car_fuel_hydrogen_fuel_cells_percentage": 5,
-            "car_fuel_bioethanol_percentage": 5,
-            "car_fuel_bio_diesel_percentage": 5,
-            "car_fuel_bi_fuel_percentage": 5,
-            "car_fuel_other_unknown_percentage": 45 
-        },
-        "U3.7_transport_electricity": {
-            "increase_renewables": -5,
-            "increase_renewables_area_affected_percentage": 100,
-            "increase_renewables_start_year": 2024,
-            "increase_renewables_end_year": 2027
+    "new_development": {
+        "new_residents": 100000,
+        "year_start": 2025,
+        "year_finish": 2030,
+        "new_settlement_distribution": {
+            "metropolitanCenter": 0.0, 
+            "urban": 50, 
+            "suburban": 25, 
+            "town": 25, 
+            "rural": 0.0
         }
     }
 }
