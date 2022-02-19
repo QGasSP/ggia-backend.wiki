@@ -10,14 +10,6 @@ yearly projections for ????
 
 ```json
 {
-    "land_use_category": {
-        "settlements": 5000,
-        "cropland": 2000,
-        "grassland": 10000,
-        "forest_land": 9000,
-        "wetland": 100,
-        "other_land": 100
-    },
     "land_use_change": {
         "settlement_to_cropland": 1,
         "settlement_to_grassland": 1,
@@ -49,8 +41,7 @@ yearly projections for ????
         "otherland_to_grassland": 1,
         "otherland_to_forestland": 1,
         "otherland_to_wetland": 1,
-        "policy_start_year": 2025,
-        "policy_end_year": 2030
+        "policy_start_year": 2025
     }
 }
 ```
@@ -58,6 +49,8 @@ yearly projections for ????
 _Note: this is just dummy data._
 
 #### Response
+
+TO BE UPDATED a/o 2/19/2022
 
 ```json
 {
