@@ -50,8 +50,6 @@ _Note: this is just dummy data._
 
 #### Response
 
-TO BE UPDATED a/o 2/19/2022
-
 ```json
 {
     "status": "success",
