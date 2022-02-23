@@ -1114,4 +1114,4 @@ _Note: this is just example data._
 
 If there are any questions about user inputs, please visit:
 
-https://github.com/QGasSP/ggia-frontend/blob/main/land-use-change-inputs.md
+https://github.com/QGasSP/ggia-frontend/blob/main/land-use-change-user-inputs.md
