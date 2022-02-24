@@ -108,7 +108,38 @@ yearly projections for carbon stock change (CSC) by country
             "settlementToOtherland": 1
         }
     },
-    "policy_start_year": 2025
+    "policyStartYear": {
+        "croplandToForestland": 2025,
+        "grasslandToForestland": 2025,
+        "wetlandToForestland": 2025,
+        "settlementToForestland": 2025,
+        "otherlandToForestland": 2025,
+        "forestlandToCropland": 2025,
+        "grasslandToCropland": 2025,
+        "wetlandToCropland": 2025,
+        "settlementToCropland": 2025,
+        "otherlandToCropland": 2025,
+        "forestlandToGrassland": 2025,
+        "croplandToGrassland": 2025,
+        "wetlandToGrassland": 2025,
+        "settlementToGrassland": 2025,
+        "otherlandToGrassland": 2025,
+        "forestlandToWetland": 2025,
+        "croplandToWetland": 2025,
+        "grasslandToWetland": 2025,
+        "LandToPeatExtraction": 2025,
+        "PeatlandRestoration": 2025,
+        "forestlandToSettlement": 2025,
+        "croplandToSettlement": 2025,
+        "grasslandToSettlement": 2025,
+        "wetlandToSettlement": 2025,
+        "otherlandToSettlement": 2025,
+        "forestlandToOtherland": 2025,
+        "croplandToOtherland": 2025,
+        "grasslandToOtherland": 2025,
+        "wetlandToOtherland": 2025,
+        "settlementToOtherland": 2025
+    }
 }
 ```
 
