@@ -10,7 +10,7 @@ yearly projections for carbon stock change (CSC) by country
 
 ```json
 {
-    "land_use_change": {
+    "landUseChange": {
         "totalArea": {
             "croplandToForestland": 1,
             "grasslandToForestland": 1,
