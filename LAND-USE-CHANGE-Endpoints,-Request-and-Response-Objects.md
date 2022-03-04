@@ -10,6 +10,8 @@ yearly projections for carbon stock change (CSC) by country
 
 ```json
 {
+    "country": "Poland",
+    "year": 2022,
     "landUseChange": {
         "totalArea": {
             "croplandToForestland": 1,
