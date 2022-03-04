@@ -1143,7 +1143,7 @@ _Note: this is just dummy data._
 }
 ```
 
-_Note: this is just example data._
+_Note: this is just dummy data._
 
 If there are any questions about user inputs, please visit:
 
