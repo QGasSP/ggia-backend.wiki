@@ -16,7 +16,7 @@ Get all default and local data set names of countries
 <EMPTY>
 ```
 
-### Response Body
+#### Response Body
 ```json
 {
     "status": "success",
@@ -170,7 +170,7 @@ Get information about CO2 emissions and yearly projections for given values
 
 _Note: this is just example data._
 
-#### Response
+#### Response body
 
 ```json
 {
@@ -2488,7 +2488,7 @@ yearly projections for carbon stock change (CSC) by country
 
 _Note: this is just dummy data._
 
-#### Response
+#### Response body
 
 ```json
 {
