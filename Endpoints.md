@@ -69,19 +69,52 @@ Get information about CO2 emissions and yearly projections for given values
             },
             "year_start": 2026,
             "year_end": 2033
+        },
+        "fuel_shares_bus": {
+            "types": {
+                "lpg": 5.0,
+                "cng": 5,
+                "electricity": 45,
+                "petrol": 5,
+                "diesel": 40
+            },
+            "year_start": 2026,
+            "year_end": 2033,
+            "affected_area": 15
+        },
+        "fuel_shares_car": {
+            "types": {
+                "lpg": 0.0,
+                "cng": 0.09,
+                "ngv": 0.54,
+                "hep": 1.5,
+                "phev": 0.64,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.0,
+                "biodiesel": 0.0,
+                "bifuel": 0.19,
+                "other": 0.0,
+                "electricity": 20,
+                "petrol": 56.3,
+                "diesel": 20.6
+            },
+            "year_start": 2026,
+            "year_end": 2033,
+            "affected_area": 15
+        },
+        "electricity_transport": {
+            "types": {
+                "renewables": -90
+            },
+            "year_start": 2026,
+            "year_end": 2033,
+            "affected_area": 15
         }
     }
 }
 ```
 
 _Note: this is just example data._
-
-|          Name                | Required   |  Type   | Description              |
-| ----------------------------:|:----------:|:-------:|:------------------------ |
-|     `country`                | required   | string  | Name of the country      |
-|     `year`                   | optional   | integer | Year                     |
-|     `population`             | required   | integer | The number of population |
-|     `settlement_distribution`| required   | object  | Division of settlements  |
 
 #### Response
 
