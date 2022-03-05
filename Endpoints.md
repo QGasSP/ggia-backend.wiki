@@ -7,6 +7,14 @@
 * [`/api/v1/calculate/transport/new-development`](#post-apiv1calculatetransportnew-development)
 * [`/api/v1/calculate/land-use-change`](#get-post-apiv1calculateland-use-change)
 
+## GET
+* [`/api/v1/import/local-dataset`](#get-apiv1importlocal-dataset)
+
+## POST
+* [`/api/v1/import/local-dataset`](#post-apiv1importlocal-dataset)
+
+___
+
 ### GET /api/v1/countries
 
 Get all default and local data set names of countries
@@ -58,6 +66,8 @@ Get all default and local data set names of countries
     }
 }
 ```
+
+___
 
 ### POST /api/v1/calculate/transport
 
@@ -1218,6 +1228,9 @@ _Note: this is just example data._
 }
 ```
 
+
+___
+
 ### POST /api/v1/calculate/transport/baseline
 
 #### Request body
@@ -1533,6 +1546,8 @@ _Note: this is just example data._
     }
 }
 ```
+
+___
 
 ### POST /api/v1/calculate/transport/new-development
 
@@ -2342,6 +2357,8 @@ _Note: this is just example data._
 ```
 
 _Note: this is just example data._
+
+___
 
 ### GET, POST /api/v1/calculate/land-use-change
 
@@ -3489,3 +3506,34 @@ _Note: this is just dummy data._
 If there are any questions about user inputs, please visit:
 
 https://github.com/QGasSP/ggia-frontend/blob/main/land-use-change-user-inputs.md
+
+___
+
+### GET /api/v1/import/local-dataset
+
+It returns local data set input template
+
+#### Request Body
+```
+<EMPTY>
+```
+#### Response Body
+```
+<FILE>
+```
+
+___
+
+### POST /api/v1/import/local-dataset
+You can import local data sets with that endpoint
+
+#### Request Body
+```
+<FILE>
+```
+#### Response Body
+```
+{
+    "status": "created"
+}
+```
