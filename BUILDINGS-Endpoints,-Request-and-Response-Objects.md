@@ -4,7 +4,7 @@
 
 ### GET, POST /api/v1/calculate/buildings
 
-yearly projections for XXX by country
+Yearly projections for CO<sub>2</sub>e emissions from the energy use in commercial buildings by country
 
 #### Request Body
 
