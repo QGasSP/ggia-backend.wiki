@@ -6,6 +6,7 @@
 * [`/api/v1/calculate/transport/baseline`](#post-apiv1calculatetransportbaseline)
 * [`/api/v1/calculate/transport/new-development`](#post-apiv1calculatetransportnew-development)
 * [`/api/v1/calculate/land-use-change`](#get-post-apiv1calculateland-use-change)
+* [`/api/v1/calculate/consumption`](CONSUMPTION-Endpoints,-Request-and-Response-Objects.md)
 
 ## GET
 * [`/api/v1/import/local-dataset`](#get-apiv1importlocal-dataset)
