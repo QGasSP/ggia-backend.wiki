@@ -15,162 +15,169 @@ Yearly projections for CO<sub>2</sub>e emissions from the energy use in resident
         "year": 2023,
         "population": 15000,
         "residential": {
-            "apartment": 1.0, 
-            "terraced": 100, 
-            "semidetached": 1.0, 
-            "detached": 1.0
+            "apartment": 1000, 
+            "terraced": 1000, 
+            "semidetached": 1000, 
+            "detached": 1000
         },
         "commercial": {
-            "retail": 1.0, 
-            "health": 100, 
-            "hospitality": 1.0, 
-            "offices": 1.0,
-            "industrial": 1.0,
-            "warehouses": 1.0
+            "retail": 1000, 
+            "health": 1000, 
+            "hospitality": 1000, 
+            "offices": 1000,
+            "industrial": 1000,
+            "warehouses": 1000,
+            "other": 1000
         }
     },
-    "emissions": {
+    "newSettlement": {
         "residential": {
             "apartment": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
+                "numberOfUnits": 1,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
             },
             "terraced": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            },   
+                "numberOfUnits": 1,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            },
             "semidetached": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            },  
+                "numberOfUnits": 1,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            },
             "detached": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            }                   
+                "numberOfUnits": 1,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            }
         },
         "commercial": {
             "retail": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
             },
             "health": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            },   
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            },
             "hospitality": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            },  
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            },
             "offices": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
             },
             "industrial": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
             },
             "warehouses": {
-                "electricity": 1,
-                "gas": 1,
-                "oil": 1,
-                "coal": 1,
-                "peat": 1,
-                "wood": 1,
-                "renewable": 1,
-                "heat": 1
-            }                                 
-        }        
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            },
+            "other": {
+                "floorArea": 1000,
+                "startYear": 2025,
+                "endYear": 2030,
+                "renewableEnergyPercent": 0.1
+            }
+        }
     },
-    "new_settlement_commercial": {
-        "retail": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
+    "policyQuantification": {
+        "residentialRetrofit": {
+            "retrofit1": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit2": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit3": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit4": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit5": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit6": {
+                "unitType": "apartment",
+                "numberOfUnits": 13,
+                "energyUseBefore": "D",
+                "energyUseAfter": "A",
+                "renewableEnergyPercent": 0.1
+            }
         },
-        "health": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
-        },        
-        "hospitality": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
-        },        
-        "offices": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
-        },
-        "industrial": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
-        },
-        "warehouses": {
-            "floor_area": 1,
-            "num_of_units": 1,
-            "start_year": 2025,
-            "end_year": 2030
+        "commercialRetrofit": {
+            "retrofit1": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit2": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit3": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit4": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit5": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            },
+            "retrofit6": {
+                "buildingType": "retail",
+                "energyDemandReductionPercent": 13,
+                "renewableEnergyPercent": 0.1
+            }
         }
     }
 }
