@@ -364,6 +364,7 @@ _Note: this is just dummy data._
                     "2050": 163.0026557815633
                 }
             },
+            "BLMax": 280.8427009346134,
             "BLTotalEmissions": {
                 "2020": 0.0,
                 "2021": 0.0,
@@ -397,6 +398,7 @@ _Note: this is just dummy data._
                 "2049": 5905.4976036741355,
                 "2050": 5825.714331048497
             },
+            "BLTotalEmissionsMax": 7624.848429840904,
             "BLTotalAreaEmissions": {
                 "2020": 0.0,
                 "2021": 0.0,
@@ -430,6 +432,7 @@ _Note: this is just dummy data._
                 "2049": 1151572032.7164564,
                 "2050": 1136014294.5544567
             },
+            "BLTotalAreaEmissionsMax": 1486845443.8189762,
             "P1": {
                 "housingEnergy": {
                     "2020": 0.0,
@@ -729,6 +732,7 @@ _Note: this is just dummy data._
                 "2049": 1969.3438576051722,
                 "2050": 1942.738022088926
             },
+            "P1TotalEmissionsMax": 5792.216473644967,
             "P1TotalAreaEmissions": {
                 "2020": 0.0,
                 "2021": 0.0,
@@ -762,6 +766,7 @@ _Note: this is just dummy data._
                 "2049": 384022052.2330085,
                 "2050": 378833914.30734056
             },
+            "P1TotalAreaEmissionsMax": 1129482212.3607686,
             "districtProp": 0.5309721793335532,
             "liquidsProp": 28.33268736148995,
             "solidsProp": 27.95986019757232,
