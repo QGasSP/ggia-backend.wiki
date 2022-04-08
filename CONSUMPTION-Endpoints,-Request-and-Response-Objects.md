@@ -17,6 +17,7 @@ If at least one policy is applied a baseline and emissions based on the policy a
     "year": 2022, /* required */
     "pop_size": 195000, /* required */
     "region": "Meath County", /* optional (else undefined) */
+    "local_dataset": "Austria: Vienna Test", /* optional, local dataset, overwrites area */
     "area_type": "average",  /* U9.4: average*, town, city, rural - * default when undefined */
     "house_size": 0, /* U9.3: if 0 (or undefined), picks default */
     "income_choice": 0, /* 0, 3, or undefined mean average (3rd_household, 40-60%) */
@@ -777,6 +778,25 @@ _Note: this is just dummy data._
             "electricityHeatProp": 91.8386530416348,
             "districtValue": 0.293617709
         }
+    }
+}
+```
+
+_Note: this is just dummy data._
+
+### GET /api/v1/calculate/consumption/datasets
+
+Returns list of names of available local datasets for consumption module.
+
+#### Response Body
+
+```json
+{
+    "status": "success",
+    "data": {
+        "datasets": [
+            "Austria: Vienna Test"
+        ]
     }
 }
 ```
