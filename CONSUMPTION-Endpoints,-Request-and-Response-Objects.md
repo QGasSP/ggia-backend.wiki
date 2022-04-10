@@ -51,7 +51,7 @@ If at least one policy is applied a baseline and emissions based on the policy a
     "modal_shift": true,  /* U12.3.0 - Consider transport modal shift? */
     "ms_fuel_scaler": 4,  /* U12.3.1 - percentage of private vehicle use reduction */
     "ms_veh_scaler": 4,  /* U12.3.2 - percentage of private vehicle ownership reduction */
-    "ms_pt_scaler": 4  /* U12.3.3 - percentage of public transport use increase */
+    "ms_pt_scaler": -4  /* U12.3.3 - percentage of public transport use increase */
 }
 ```
 
@@ -62,6 +62,7 @@ If at least one policy is applied a baseline and emissions based on the policy a
     "year": 2022,
     "pop_size": 195000,
     "region": "Meath County",
+    "local_dataset": "",
     "area_type": "average",
     "house_size": 0,
     "income_choice": 0,
