@@ -17,7 +17,7 @@ Yearly projections for CO<sub>2</sub>e emissions from the energy use in resident
         "residential": {
             "apartment": 1000, 
             "terraced": 1000, 
-            "semidetached": 1000, 
+            "semiDetached": 1000, 
             "detached": 1000
         },
         "commercial": {
@@ -43,7 +43,7 @@ Yearly projections for CO<sub>2</sub>e emissions from the energy use in resident
                 "endYear": 2030,
                 "renewableEnergyPercent": 0.1
             },
-            "semidetached": {
+            "semiDetached": {
                 "numberOfUnits": 1,
                 "startYear": 2025,
                 "endYear": 2030,
@@ -111,7 +111,7 @@ Yearly projections for CO<sub>2</sub>e emissions from the energy use in resident
                 "endYear": 2030,
                 "renewableEnergyPercent": 0.2
             },
-            "semidetached": {
+            "semiDetached": {
                 "numberOfExistingUnits": 100,
                 "densificationRate": 0.5,
                 "startYear": 2025,
@@ -294,7 +294,7 @@ _Note: this is just dummy data._
             "2022": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -306,7 +306,7 @@ _Note: this is just dummy data._
             "2023": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -318,7 +318,7 @@ _Note: this is just dummy data._
             "2024": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -330,7 +330,7 @@ _Note: this is just dummy data._
             "2025": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -342,7 +342,7 @@ _Note: this is just dummy data._
             "2026": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -354,7 +354,7 @@ _Note: this is just dummy data._
             "2027": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -366,7 +366,7 @@ _Note: this is just dummy data._
             "2028": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -378,7 +378,7 @@ _Note: this is just dummy data._
             "2029": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -390,7 +390,7 @@ _Note: this is just dummy data._
             "2030": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -402,7 +402,7 @@ _Note: this is just dummy data._
             "2031": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -414,7 +414,7 @@ _Note: this is just dummy data._
             "2032": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -426,7 +426,7 @@ _Note: this is just dummy data._
             "2033": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -438,7 +438,7 @@ _Note: this is just dummy data._
             "2034": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -450,7 +450,7 @@ _Note: this is just dummy data._
             "2035": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -462,7 +462,7 @@ _Note: this is just dummy data._
             "2036": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -474,7 +474,7 @@ _Note: this is just dummy data._
             "2037": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -486,7 +486,7 @@ _Note: this is just dummy data._
             "2038": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -498,7 +498,7 @@ _Note: this is just dummy data._
             "2039": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -510,7 +510,7 @@ _Note: this is just dummy data._
             "2040": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -522,7 +522,7 @@ _Note: this is just dummy data._
             "2041": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -534,7 +534,7 @@ _Note: this is just dummy data._
             "2042": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -546,7 +546,7 @@ _Note: this is just dummy data._
             "2043": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -558,7 +558,7 @@ _Note: this is just dummy data._
             "2044": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -570,7 +570,7 @@ _Note: this is just dummy data._
             "2045": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -582,7 +582,7 @@ _Note: this is just dummy data._
             "2046": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -594,7 +594,7 @@ _Note: this is just dummy data._
             "2047": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -606,7 +606,7 @@ _Note: this is just dummy data._
             "2048": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -618,7 +618,7 @@ _Note: this is just dummy data._
             "2049": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -630,7 +630,7 @@ _Note: this is just dummy data._
             "2050": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -644,7 +644,7 @@ _Note: this is just dummy data._
             "2022": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -656,7 +656,7 @@ _Note: this is just dummy data._
             "2023": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -668,7 +668,7 @@ _Note: this is just dummy data._
             "2024": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -680,7 +680,7 @@ _Note: this is just dummy data._
             "2025": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -692,7 +692,7 @@ _Note: this is just dummy data._
             "2026": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -704,7 +704,7 @@ _Note: this is just dummy data._
             "2027": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -716,7 +716,7 @@ _Note: this is just dummy data._
             "2028": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -728,7 +728,7 @@ _Note: this is just dummy data._
             "2029": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -740,7 +740,7 @@ _Note: this is just dummy data._
             "2030": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -752,7 +752,7 @@ _Note: this is just dummy data._
             "2031": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -764,7 +764,7 @@ _Note: this is just dummy data._
             "2032": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -776,7 +776,7 @@ _Note: this is just dummy data._
             "2033": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -788,7 +788,7 @@ _Note: this is just dummy data._
             "2034": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -800,7 +800,7 @@ _Note: this is just dummy data._
             "2035": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -812,7 +812,7 @@ _Note: this is just dummy data._
             "2036": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -824,7 +824,7 @@ _Note: this is just dummy data._
             "2037": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -836,7 +836,7 @@ _Note: this is just dummy data._
             "2038": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -848,7 +848,7 @@ _Note: this is just dummy data._
             "2039": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -860,7 +860,7 @@ _Note: this is just dummy data._
             "2040": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -872,7 +872,7 @@ _Note: this is just dummy data._
             "2041": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -884,7 +884,7 @@ _Note: this is just dummy data._
             "2042": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -896,7 +896,7 @@ _Note: this is just dummy data._
             "2043": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -908,7 +908,7 @@ _Note: this is just dummy data._
             "2044": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -920,7 +920,7 @@ _Note: this is just dummy data._
             "2045": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -932,7 +932,7 @@ _Note: this is just dummy data._
             "2046": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -944,7 +944,7 @@ _Note: this is just dummy data._
             "2047": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -956,7 +956,7 @@ _Note: this is just dummy data._
             "2048": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -968,7 +968,7 @@ _Note: this is just dummy data._
             "2049": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
@@ -980,7 +980,7 @@ _Note: this is just dummy data._
             "2050": {
                 "apartments": 1,
                 "terraced": 1,
-                "semidetached": 1,
+                "semiDetached": 1,
                 "detached": 1,
                 "retail": 1,
                 "health": 1,
