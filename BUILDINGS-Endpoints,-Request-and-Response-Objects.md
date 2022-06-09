@@ -545,10 +545,10 @@ _Note: this is just dummy data._
 
 ```json
 {
-    "country": "Poland",
+    "country": "Austria",
     "year": 2023,
     "population": 15000,
-    "baseline": {
+    "baseline":{
         "residential": {
             "apartment": 1000, 
             "terraced": 1000, 
@@ -556,7 +556,7 @@ _Note: this is just dummy data._
             "detached": 1000
         },
         "commercial": {
-            "retail": 1000, 
+            "retail": 1000,
             "health": 1000, 
             "hospitality": 1000, 
             "offices": 1000,
@@ -724,7 +724,7 @@ _Note: this is just dummy data._
                 "energyUseAfter": "A",
                 "renewableEnergyPercent": 0.1,
                 "startYear": 2025,
-                "endYear": 2030                
+                "endYear": 2030
             },
             "retrofit3": {
                 "unitType": "apartment",
@@ -733,7 +733,7 @@ _Note: this is just dummy data._
                 "energyUseAfter": "A",
                 "renewableEnergyPercent": 0.1,
                 "startYear": 2025,
-                "endYear": 2030                
+                "endYear": 2030
             },
             "retrofit4": {
                 "unitType": "apartment",
@@ -742,7 +742,7 @@ _Note: this is just dummy data._
                 "energyUseAfter": "A",
                 "renewableEnergyPercent": 0.1,
                 "startYear": 2025,
-                "endYear": 2030                
+                "endYear": 2030
             },
             "retrofit5": {
                 "unitType": "apartment",
@@ -751,7 +751,7 @@ _Note: this is just dummy data._
                 "energyUseAfter": "A",
                 "renewableEnergyPercent": 0.1,
                 "startYear": 2025,
-                "endYear": 2030                
+                "endYear": 2030
             },
             "retrofit6": {
                 "unitType": "apartment",
@@ -760,7 +760,7 @@ _Note: this is just dummy data._
                 "energyUseAfter": "A",
                 "renewableEnergyPercent": 0.1,
                 "startYear": 2025,
-                "endYear": 2030            
+                "endYear": 2030
             }
         },
         "commercialRetrofit": {
@@ -812,6 +812,50 @@ _Note: this is just dummy data._
                 "startYear": 2025,
                 "endYear": 2030
             }
+        },
+        "buildingChanges": {
+            "retrofit1": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            },
+            "retrofit2": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            },
+            "retrofit3": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            },
+            "retrofit4": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            },
+            "retrofit5": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            },
+            "retrofit6": {
+                "fromType": "retail",
+                "toType": "retail",
+                "totalFloorArea": 1300,
+                "fromConversionsImplemented": 2023,
+                "toConversionsImplemented": 2043
+            }
         }
     }
 }
@@ -827,44 +871,44 @@ _Note: this is just dummy data._
   "data": {
     "settlementsTable": {
       "apartment": {
-        "electricity": 1238.0,
-        "gas": 450.0,
-        "oil": 103.6,
-        "coal": 1445.7,
+        "electricity": 674.8,
+        "gas": 504.8,
+        "oil": 475.4,
+        "coal": 0.0,
         "peat": 0.0,
         "wood": 0.0,
         "renewable": 0.0,
-        "heat": 866.3
+        "heat": 477.1
       },
       "terraced": {
-        "electricity": 1368.3,
-        "gas": 497.3,
-        "oil": 114.5,
-        "coal": 1597.9,
+        "electricity": 745.9,
+        "gas": 557.9,
+        "oil": 525.4,
+        "coal": 0.0,
         "peat": 0.0,
         "wood": 0.0,
         "renewable": 0.0,
-        "heat": 957.5
+        "heat": 527.3
       },
       "semiDetached": {
-        "electricity": 1433.5,
-        "gas": 521.0,
-        "oil": 119.9,
-        "coal": 1674.0,
+        "electricity": 781.4,
+        "gas": 584.5,
+        "oil": 550.4,
+        "coal": 0.0,
         "peat": 0.0,
         "wood": 0.0,
         "renewable": 0.0,
-        "heat": 1003.1
+        "heat": 552.4
       },
       "detached": {
-        "electricity": 2202.4,
-        "gas": 800.5,
-        "oil": 184.3,
-        "coal": 2571.9,
+        "electricity": 1200.5,
+        "gas": 898.0,
+        "oil": 845.7,
+        "coal": 0.0,
         "peat": 0.0,
         "wood": 0.0,
         "renewable": 0.0,
-        "heat": 1541.1
+        "heat": 848.7
       }
     },
     "policyTable": {
@@ -889,14 +933,14 @@ _Note: this is just dummy data._
         "heat": 0.0
       },
       "hospitality": {
-        "electricity": 0.0,
+        "electricity": 0.1,
         "gas": 0.0,
         "oil": 0.0,
         "coal": 0.0,
         "peat": 0.0,
         "wood": 0.0,
         "renewable": 0.0,
-        "heat": 0.0
+        "heat": 0.1
       },
       "offices": {
         "electricity": 0.0,
@@ -931,368 +975,396 @@ _Note: this is just dummy data._
     },
     "graph": {
       "2023": {
-        "baseline": 20690.8,
-        "apartment": 4103.6,
-        "terraced": 4535.5,
-        "semiDetached": 4751.5,
-        "detached": 7300.200000000001,
+        "baseline": 10750.4,
+        "apartment": 2132.1,
+        "terraced": 2356.5,
+        "semiDetached": 2468.7000000000003,
+        "detached": 3792.8999999999996,
         "retail": 0.0,
         "health": 0.0,
-        "hospitality": 0.0,
+        "hospitality": 0.2,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.0,
+        "total": 10750.400000000001
       },
       "2024": {
-        "baseline": 20591.1,
-        "apartment": 4083.8,
-        "terraced": 4513.7,
-        "semiDetached": 4728.6,
-        "detached": 7265.0,
+        "baseline": 10515.6,
+        "apartment": 2093.5,
+        "terraced": 2302.8999999999996,
+        "semiDetached": 2412.5,
+        "detached": 3706.5,
         "retail": 0.0,
         "health": 0.0,
-        "hospitality": 0.0,
+        "hospitality": 0.2,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.0,
+        "total": 10515.6
       },
       "2025": {
-        "baseline": 20492.8,
-        "apartment": 4073.9808,
-        "terraced": 4502.3794,
-        "semiDetached": 4716.7784,
-        "detached": 7246.767,
+        "baseline": 10281.9,
+        "apartment": 2059.092,
+        "terraced": 2253.7914,
+        "semiDetached": 2361.091,
+        "detached": 3627.3862000000004,
         "retail": 0.0,
         "health": 0.0,
-        "hospitality": 0.0,
+        "hospitality": 0.3996,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.1996,
+        "total": 10301.959800000002
       },
       "2026": {
-        "baseline": 20396.399999999998,
-        "apartment": 4064.162,
-        "terraced": 4491.2594,
-        "semiDetached": 4705.1574,
-        "detached": 7229.0344000000005,
+        "baseline": 10057.9,
+        "apartment": 2024.4844,
+        "terraced": 2207.0832,
+        "semiDetached": 2312.1824,
+        "detached": 3552.4727999999996,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.1996,
+        "hospitality": 0.699,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.1996,
+        "total": 10097.321
       },
       "2027": {
-        "baseline": 20300.6,
-        "apartment": 4054.4433999999997,
-        "terraced": 4480.1396,
-        "semiDetached": 4693.6364,
-        "detached": 7211.1026,
+        "baseline": 9834.9,
+        "apartment": 1990.1763999999998,
+        "terraced": 2160.7748,
+        "semiDetached": 2263.6736,
+        "detached": 3477.8594000000003,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.1996,
+        "hospitality": 0.9984,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.3992,
+        "total": 9894.0814
       },
       "2028": {
-        "baseline": 20207.3,
-        "apartment": 4044.9254,
-        "terraced": 4469.5198,
-        "semiDetached": 4682.3162,
-        "detached": 7193.8712,
+        "baseline": 9622.8,
+        "apartment": 1956.568,
+        "terraced": 2117.2666,
+        "semiDetached": 2217.9651999999996,
+        "detached": 3407.5464,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.2994,
+        "hospitality": 1.3978000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.499,
+        "total": 9701.5424
       },
       "2029": {
-        "baseline": 20114.8,
-        "apartment": 4035.5076,
-        "terraced": 4458.8008,
-        "semiDetached": 4670.9962000000005,
-        "detached": 7176.440600000001,
+        "baseline": 9411.4,
+        "apartment": 1923.1594,
+        "terraced": 2073.7584,
+        "semiDetached": 2172.5566,
+        "detached": 3337.7332000000006,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 9509.902800000002
       },
       "2030": {
-        "baseline": 20024.7,
-        "apartment": 4026.2902,
-        "terraced": 4448.282200000001,
-        "semiDetached": 4660.0766,
-        "detached": 7159.9102,
+        "baseline": 9201.199999999999,
+        "apartment": 1889.7509999999997,
+        "terraced": 2030.5506,
+        "semiDetached": 2127.1482,
+        "detached": 3268.2204,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 9318.7646
       },
       "2031": {
-        "baseline": 19600.5,
-        "apartment": 3939.8947999999996,
-        "terraced": 4352.787200000001,
-        "semiDetached": 4560.0818,
-        "detached": 7006.118399999999,
+        "baseline": 8965.4,
+        "apartment": 1853.1498,
+        "terraced": 1975.8512,
+        "semiDetached": 2069.949,
+        "detached": 3180.3214000000003,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 9082.365800000001
       },
       "2032": {
-        "baseline": 19209.4,
-        "apartment": 3860.0992,
-        "terraced": 4264.7918,
-        "semiDetached": 4467.8866,
-        "detached": 6864.4258,
+        "baseline": 8734.7,
+        "apartment": 1817.5486,
+        "terraced": 1922.352,
+        "semiDetached": 2013.9496000000001,
+        "detached": 3094.0226,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 8850.9672
       },
       "2033": {
-        "baseline": 18847.7,
-        "apartment": 3786.4032,
-        "terraced": 4183.396000000001,
-        "semiDetached": 4382.4912,
-        "detached": 6733.4326,
+        "baseline": 8505.699999999999,
+        "apartment": 1780.7474,
+        "terraced": 1869.6526,
+        "semiDetached": 1958.5504,
+        "detached": 3009.3236,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 8621.3684
       },
       "2034": {
-        "baseline": 18512.7,
-        "apartment": 3718.1068,
-        "terraced": 4108.0,
-        "semiDetached": 4303.4954,
-        "detached": 6612.039000000001,
+        "baseline": 8289.5,
+        "apartment": 1744.3464,
+        "terraced": 1820.3532,
+        "semiDetached": 1906.951,
+        "detached": 2929.7248,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 8404.4698
       },
       "2035": {
-        "baseline": 18204.4,
-        "apartment": 3655.2103999999995,
-        "terraced": 4038.6036,
-        "semiDetached": 4230.7992,
-        "detached": 6500.245,
+        "baseline": 8074.1,
+        "apartment": 1706.7453999999998,
+        "terraced": 1771.4539999999997,
+        "semiDetached": 1855.7518,
+        "detached": 2851.2258,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.8968,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 8188.2714
       },
       "2036": {
-        "baseline": 17918.9,
-        "apartment": 3597.1133999999997,
-        "terraced": 3974.3070000000002,
-        "semiDetached": 4163.4028,
-        "detached": 6396.850399999999,
+        "baseline": 7863.700000000001,
+        "apartment": 1670.0444000000002,
+        "terraced": 1723.6546,
+        "semiDetached": 1805.9524,
+        "detached": 2774.5267999999996,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.6986,
+        "total": 7977.172799999999
       },
       "2037": {
-        "baseline": 17655.3,
-        "apartment": 3543.3164,
-        "terraced": 3914.9102,
-        "semiDetached": 4101.3060000000005,
-        "detached": 6301.3554,
+        "baseline": 7662.700000000001,
+        "apartment": 1632.7423999999999,
+        "terraced": 1679.0552000000002,
+        "semiDetached": 1758.953,
+        "detached": 2702.3278,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 7775.9731999999985
       },
       "2038": {
-        "baseline": 17411.1,
-        "apartment": 3493.619,
-        "terraced": 3860.013,
-        "semiDetached": 4043.709,
-        "detached": 6212.860000000001,
+        "baseline": 7464.7,
+        "apartment": 1596.2404000000001,
+        "terraced": 1634.8558,
+        "semiDetached": 1712.6536,
+        "detached": 2631.3286000000003,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 7577.973199999999
       },
       "2039": {
-        "baseline": 17186.3,
-        "apartment": 3447.7216,
-        "terraced": 3809.3158,
-        "semiDetached": 3990.7118,
-        "detached": 6131.3644,
+        "baseline": 7271.0,
+        "apartment": 1560.2388,
+        "terraced": 1591.5564,
+        "semiDetached": 1667.3542000000002,
+        "detached": 2561.9296,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 7383.973799999999
       },
       "2040": {
-        "baseline": 16977.8,
-        "apartment": 3405.2237999999998,
-        "terraced": 3762.4182,
-        "semiDetached": 3941.5144,
-        "detached": 6055.868399999999,
+        "baseline": 7085.0,
+        "apartment": 1523.1370000000002,
+        "terraced": 1550.8568,
+        "semiDetached": 1624.7548,
+        "detached": 2496.2306,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 7197.873999999999
       },
       "2041": {
-        "baseline": 16785.7,
-        "apartment": 3366.026,
-        "terraced": 3719.1205999999997,
-        "semiDetached": 3896.2168,
-        "detached": 5986.272,
+        "baseline": 6908.199999999999,
+        "apartment": 1492.1345999999999,
+        "terraced": 1511.0574000000001,
+        "semiDetached": 1583.0554000000002,
+        "detached": 2432.1314,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 7021.2735999999995
       },
       "2042": {
-        "baseline": 16608.1,
-        "apartment": 3329.828,
-        "terraced": 3679.2226,
-        "semiDetached": 3854.3190000000004,
-        "detached": 5921.8754,
+        "baseline": 6732.0,
+        "apartment": 1460.1322,
+        "terraced": 1471.658,
+        "semiDetached": 1541.756,
+        "detached": 2368.8322,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.499,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6845.273199999999
       },
       "2043": {
-        "baseline": 16444.2,
-        "apartment": 3296.4298,
-        "terraced": 3642.2246,
-        "semiDetached": 3815.7210000000005,
-        "detached": 5862.4786,
+        "baseline": 6558.5,
+        "apartment": 1427.7296,
+        "terraced": 1433.2584000000002,
+        "semiDetached": 1501.3566,
+        "detached": 2306.933,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.7970000000000002,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6672.0725999999995
       },
       "2044": {
-        "baseline": 16292.400000000001,
-        "apartment": 3265.5314,
-        "terraced": 3608.1264,
-        "semiDetached": 3779.8230000000003,
-        "detached": 5807.481400000001,
+        "baseline": 6392.4,
+        "apartment": 1393.9274,
+        "terraced": 1397.0589999999997,
+        "semiDetached": 1463.557,
+        "detached": 2248.734,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6505.972599999998
       },
       "2045": {
-        "baseline": 16152.1,
-        "apartment": 3236.9329999999995,
-        "terraced": 3576.528,
-        "semiDetached": 3746.8246,
-        "detached": 5756.5842,
+        "baseline": 6230.4,
+        "apartment": 1361.7244,
+        "terraced": 1361.7594,
+        "semiDetached": 1426.5576,
+        "detached": 2191.9346,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6344.6712
       },
       "2046": {
-        "baseline": 16023.1,
-        "apartment": 3210.6344,
-        "terraced": 3547.4296,
-        "semiDetached": 3716.4262,
-        "detached": 5709.8866,
+        "baseline": 6068.299999999999,
+        "apartment": 1328.4212000000002,
+        "terraced": 1326.76,
+        "semiDetached": 1389.958,
+        "detached": 2135.4354,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6183.269799999999
       },
       "2047": {
-        "baseline": 15903.1,
-        "apartment": 3186.1357999999996,
-        "terraced": 3520.431,
-        "semiDetached": 3688.0278,
-        "detached": 5666.4888,
+        "baseline": 5908.2,
+        "apartment": 1294.2183999999997,
+        "terraced": 1292.4604,
+        "semiDetached": 1354.0586,
+        "detached": 2080.2362,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 6023.668799999999
       },
       "2048": {
-        "baseline": 15792.7,
-        "apartment": 3163.637,
-        "terraced": 3495.6322,
-        "semiDetached": 3662.0292,
-        "detached": 5626.3910000000005,
+        "baseline": 5755.1,
+        "apartment": 1258.8156,
+        "terraced": 1260.4608,
+        "semiDetached": 1320.459,
+        "detached": 2028.7369999999999,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 5871.167599999999
       },
       "2049": {
-        "baseline": 15690.5,
-        "apartment": 3142.8379999999997,
-        "terraced": 3472.6334,
-        "semiDetached": 3637.9304,
-        "detached": 5589.393,
+        "baseline": 5603.6,
+        "apartment": 1223.3120000000001,
+        "terraced": 1228.9614,
+        "semiDetached": 1287.4596000000001,
+        "detached": 1978.1376,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 5720.565799999999
       },
       "2050": {
-        "baseline": 15596.5,
-        "apartment": 3123.6392,
-        "terraced": 3451.4346,
-        "semiDetached": 3615.7316,
-        "detached": 5555.294800000001,
+        "baseline": 5452.5,
+        "apartment": 1186.8085999999998,
+        "terraced": 1197.8618,
+        "semiDetached": 1254.96,
+        "detached": 1928.0384,
         "retail": 0.0,
-        "health": 0.0,
-        "hospitality": 0.0,
+        "health": 0.3992,
+        "hospitality": 1.6972,
         "offices": 0.0,
         "industrial": 0.0,
-        "warehouses": 0.0
+        "warehouses": 0.5988,
+        "total": 5570.363999999999
       }
     }
   }
