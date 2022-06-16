@@ -14,7 +14,7 @@
 ```json
 {
     "metro_tram_list": {
-        "country": "Italy"
+        "country": "Finland"
     }
 }
 ```
@@ -29,28 +29,11 @@ _Note: this is just dummy data._
     "data": {
         "metro_tram_list": {
             "metro_list": {
-                "metro_1": "Brescia",
-                "metro_2": "Catania",
-                "metro_3": "Genoa",
-                "metro_4": "Milan",
-                "metro_5": "Naples",
-                "metro_6": "Rome",
-                "metro_7": "Turin"
+                "metro_1": "Helsinki"
             },
             "tram_list": {
-                "tram_1": "Bergamo–Albino light rail",
-                "tram_2": "Cagliari light rail",
-                "tram_3": "Florence",
-                "tram_4": "Messina",
-                "tram_5": "Mestre",
-                "tram_6": "Milan",
-                "tram_7": "Naples",
-                "tram_8": "Padua",
-                "tram_9": "Palermo",
-                "tram_10": "Rome",
-                "tram_11": "Sassari",
-                "tram_12": "Turin",
-                "tram_13": "Trieste–Opicina"
+                "tram_1": "Helsinki",
+                "tram_2": "Tampere"
             }
         }
     }
