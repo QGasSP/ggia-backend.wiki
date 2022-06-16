@@ -1258,7 +1258,110 @@ _Note: this is just dummy data._
 #### Request Body /api/v1/calculate/transport
 
 ```json
-
+{
+    "baseline": {
+        "country": "Ireland",
+        "year": 2022,
+        "population": 195000,
+        "settlementDistribution": {
+            "metropolitanCenter": 50,
+            "urban": 10,
+            "suburban": 10,
+            "town": 10,
+            "rural": 20
+        },
+        "metro_split": {},
+        "tram_split": {
+            "Dublin": 100
+        }
+    },
+    "newDevelopment": {
+        "newResidents": 10000,
+        "yearStart": 2025,
+        "yearFinish": 2032,
+        "newSettlementDistribution": {
+            "metropolitanCenter": 60,
+            "urban": 10,
+            "suburban": 10,
+            "town": 10,
+            "rural": 10
+        }
+    },
+    "policyQuantification": {
+        "passengerMobility": {
+            "expectedChange": 10,
+            "affectedArea": 20,
+            "yearStart": 2023,
+            "yearEnd": 2035
+        },
+        "freightTransport": {
+            "expectedChange": 23,
+            "yearStart": 2024,
+            "yearEnd": 2044
+        },
+        "modalSplitPassenger": {
+            "shares": {
+                "bus": 20,
+                "metro": 20,
+                "tram": 20,
+                "train": 20,
+                "car": 20
+            },
+            "affectedPopulation": 19,
+            "yearStart": 2023,
+            "yearEnd": 2043
+        },
+        "modalSplitFreight": {
+            "shares": {
+                "railTransport": 10,
+                "waterwaysTransport": 20,
+                "roadTransport": 30
+            },
+            "yearStart": 2023,
+            "yearEnd": 2029
+        },
+        "fuelSharesBus": {
+            "types": {
+                "lpg": 12,
+                "cng": 1,
+                "electricity": 2,
+                "petrol": 33,
+                "diesel": 3
+            },
+            "yearStart": 2023,
+            "yearEnd": 2048,
+            "affectedArea": 20
+        },
+        "fuelSharesCar": {
+            "types": {
+                "lpg": 12.0,
+                "cng": 1.0,
+                "ngv": 3.0,
+                "p_e_hybrid": 9.0,
+                "p_e_phev": 1.0,
+                "d_e_hybrid": 0.0,
+                "d_e_phev": 0.0,
+                "hydrogen_fuel": 10.0,
+                "bioethanol": 2.0,
+                "biodiesel": 3.0,
+                "bifuel": 3.0,
+                "other": 2.0,
+                "electricity": 20
+            },
+            "yearStart": 2040,
+            "yearEnd": 2050,
+            "affectedArea": 10
+        },
+        "electricityTransport": {
+            "types": {
+                "renewables": 21
+            },
+            "yearStart": 2030,
+            "yearEnd": 2035,
+            "affectedArea": 9
+        }
+    }
+}
 ```
 
 _Note: this is just dummy data._
@@ -1266,5 +1369,5 @@ _Note: this is just dummy data._
 #### Response /api/v1/calculate/transport
 
 ```json
-
+TBA
 ```
