@@ -40,6 +40,22 @@ _Note: this is just dummy data._
 }
 ```
 
+For countries that do not have metros or trams, the response would be like so:
+
+```json
+{
+    "status": "success",
+    "data": {
+        "metro_tram_list": {
+            "metro_list": {},
+            "tram_list": {
+                "tram_1": "Dublin"
+            }
+        }
+    }
+}
+```
+
 _Note: this is just dummy data._
 
 ### POST /api/v1/calculate/transport/baseline
