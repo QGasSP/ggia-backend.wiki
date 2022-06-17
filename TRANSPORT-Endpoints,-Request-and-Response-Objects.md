@@ -1339,7 +1339,7 @@ _Note: this is just dummy data._
                 "biodiesel": 3.0,
                 "bifuel": 3.0,
                 "other": 2.0,
-                "electricity": 20
+                "electricity_bev": 20
             },
             "yearStart": 2040,
             "yearEnd": 2050,
