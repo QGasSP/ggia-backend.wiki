@@ -74,6 +74,12 @@ _Note: this is just dummy data._
             "town": 10,
             "rural": 20
         },
+        "intensity_non_res_and_ft": {
+            "non_res_pt": "none",
+            "ft_road": "low_intensity",
+            "ft_rail": "average_intensity",
+            "ft_water": "high_intensity"
+        },
         "metro_split": {
             "Helsinki": 50
         },
@@ -650,6 +656,12 @@ _Note: this is just dummy data._
             "suburban": 10,
             "town": 10,
             "rural": 20
+        },
+        "intensity_non_res_and_ft": {
+            "non_res_pt": "none",
+            "ft_road": "low_intensity",
+            "ft_rail": "average_intensity",
+            "ft_water": "high_intensity"
         },
         "metro_split": {
             "Helsinki": 50
@@ -1976,8 +1988,8 @@ _Note: this is just dummy data._
 ```json
 {
     "baseline": {
-        "country": "Ireland",
-        "year": 2022,
+        "country": "Finland",
+        "year": 2023,
         "population": 195000,
         "settlementDistribution": {
             "metropolitanCenter": 50,
@@ -1986,9 +1998,18 @@ _Note: this is just dummy data._
             "town": 10,
             "rural": 20
         },
-        "metro_split": {},
+        "intensity_non_res_and_ft": {
+            "non_res_pt": "none",
+            "ft_road": "low_intensity",
+            "ft_rail": "average_intensity",
+            "ft_water": "high_intensity"
+        },
+        "metro_split": {
+            "Helsinki": 50
+        },
         "tram_split": {
-            "Dublin": 100
+            "Helsinki": 50,
+            "Tampere": 100
         }
     },
     "newDevelopment": {
@@ -2031,7 +2052,7 @@ _Note: this is just dummy data._
             "shares": {
                 "railTransport": 10,
                 "waterwaysTransport": 20,
-                "roadTransport": 30
+                "roadTransport": 70
             },
             "yearStart": 2023,
             "yearEnd": 2029
@@ -2042,7 +2063,7 @@ _Note: this is just dummy data._
                 "cng": 1,
                 "electricity": 2,
                 "petrol": 33,
-                "diesel": 3
+                "diesel": 52
             },
             "yearStart": 2023,
             "yearEnd": 2048,
