@@ -3675,7 +3675,7 @@ _Note: this is just dummy data._
                 "2050": 43.4487348311154
             }
         },
-        "policy_quantification_absolute": {
+        "absolute_policy_quantification": {
             "bus": {
                 "2023": 0.06611408826675122,
                 "2024": 0.06591624768615362,
