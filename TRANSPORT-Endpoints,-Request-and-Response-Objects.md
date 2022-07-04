@@ -7,6 +7,7 @@
 * [`/api/v1/calculate/transport/new-development`](#post-apiv1calculatetransportnew-development) -
   [`response`](#response-apiv1calculatetransportnew-development)
 * [`/api/v1/calculate/transport`](#post-apiv1calculatetransport) - [`response`](#response-apiv1calculatetransport)
+* [Key Descriptions](#key-descriptions)
 
 ### POST /api/v1/calculate/transport/metro-tram-list
 #### Request Body /api/v1/calculate/transport/metro-tram-list
@@ -4244,3 +4245,11 @@ _Note: this is just dummy data._
     }
 }
 ```
+
+### Key Descriptions
+* `data` --> `baseline` --> `projections`: Per capita baseline emissions
+* `data` --> `baseline` --> `absolute_projections`: Baseline emissions
+* `data` --> `new_development` --> `emissions`: Per capita new-development emissions
+* `data` --> `new_development` --> `absolute_emissions`: New-development emissions
+* `data` --> `policy_quantification`: Per capita policy-quantification emissions
+* `data` --> `absolute_policy_quantification`: Policy-quantification emissions
