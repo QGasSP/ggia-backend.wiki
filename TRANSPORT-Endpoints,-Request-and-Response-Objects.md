@@ -2160,6 +2160,1110 @@ _Note: this is just dummy data._
                     }
                 }
             }
+        },
+        "modal_split_percentage": {
+            "passenger_transport": {
+                "2023": {
+                    "bus": 11.482,
+                    "car": 71.853,
+                    "metro": 1.831,
+                    "tram": 2.092,
+                    "train": 12.742
+                },
+                "2024": {
+                    "bus": 11.459,
+                    "car": 71.778,
+                    "metro": 1.842,
+                    "tram": 2.105,
+                    "train": 12.817
+                },
+                "2025": {
+                    "bus": 11.403,
+                    "car": 71.787,
+                    "metro": 1.853,
+                    "tram": 2.117,
+                    "train": 12.84
+                },
+                "2026": {
+                    "bus": 11.349,
+                    "car": 71.793,
+                    "metro": 1.864,
+                    "tram": 2.13,
+                    "train": 12.864
+                },
+                "2027": {
+                    "bus": 11.295,
+                    "car": 71.797,
+                    "metro": 1.875,
+                    "tram": 2.143,
+                    "train": 12.89
+                },
+                "2028": {
+                    "bus": 11.243,
+                    "car": 71.8,
+                    "metro": 1.886,
+                    "tram": 2.156,
+                    "train": 12.916
+                },
+                "2029": {
+                    "bus": 11.191,
+                    "car": 71.8,
+                    "metro": 1.897,
+                    "tram": 2.168,
+                    "train": 12.944
+                },
+                "2030": {
+                    "bus": 11.14,
+                    "car": 71.797,
+                    "metro": 1.909,
+                    "tram": 2.181,
+                    "train": 12.972
+                },
+                "2031": {
+                    "bus": 11.137,
+                    "car": 71.704,
+                    "metro": 1.92,
+                    "tram": 2.194,
+                    "train": 13.046
+                },
+                "2032": {
+                    "bus": 11.133,
+                    "car": 71.61,
+                    "metro": 1.93,
+                    "tram": 2.206,
+                    "train": 13.12
+                },
+                "2033": {
+                    "bus": 11.13,
+                    "car": 71.516,
+                    "metro": 1.941,
+                    "tram": 2.219,
+                    "train": 13.194
+                },
+                "2034": {
+                    "bus": 11.126,
+                    "car": 71.422,
+                    "metro": 1.952,
+                    "tram": 2.231,
+                    "train": 13.269
+                },
+                "2035": {
+                    "bus": 11.122,
+                    "car": 71.327,
+                    "metro": 1.963,
+                    "tram": 2.244,
+                    "train": 13.344
+                },
+                "2036": {
+                    "bus": 11.119,
+                    "car": 71.232,
+                    "metro": 1.974,
+                    "tram": 2.257,
+                    "train": 13.419
+                },
+                "2037": {
+                    "bus": 11.115,
+                    "car": 71.136,
+                    "metro": 1.986,
+                    "tram": 2.269,
+                    "train": 13.494
+                },
+                "2038": {
+                    "bus": 11.111,
+                    "car": 71.04,
+                    "metro": 1.997,
+                    "tram": 2.282,
+                    "train": 13.57
+                },
+                "2039": {
+                    "bus": 11.107,
+                    "car": 70.944,
+                    "metro": 2.008,
+                    "tram": 2.295,
+                    "train": 13.647
+                },
+                "2040": {
+                    "bus": 11.103,
+                    "car": 70.847,
+                    "metro": 2.019,
+                    "tram": 2.308,
+                    "train": 13.723
+                },
+                "2041": {
+                    "bus": 11.099,
+                    "car": 70.75,
+                    "metro": 2.031,
+                    "tram": 2.321,
+                    "train": 13.8
+                },
+                "2042": {
+                    "bus": 11.094,
+                    "car": 70.653,
+                    "metro": 2.042,
+                    "tram": 2.334,
+                    "train": 13.877
+                },
+                "2043": {
+                    "bus": 11.09,
+                    "car": 70.555,
+                    "metro": 2.053,
+                    "tram": 2.347,
+                    "train": 13.955
+                },
+                "2044": {
+                    "bus": 11.086,
+                    "car": 70.457,
+                    "metro": 2.065,
+                    "tram": 2.36,
+                    "train": 14.033
+                },
+                "2045": {
+                    "bus": 11.081,
+                    "car": 70.358,
+                    "metro": 2.076,
+                    "tram": 2.373,
+                    "train": 14.111
+                },
+                "2046": {
+                    "bus": 11.077,
+                    "car": 70.259,
+                    "metro": 2.088,
+                    "tram": 2.386,
+                    "train": 14.19
+                },
+                "2047": {
+                    "bus": 11.072,
+                    "car": 70.16,
+                    "metro": 2.1,
+                    "tram": 2.399,
+                    "train": 14.269
+                },
+                "2048": {
+                    "bus": 11.067,
+                    "car": 70.061,
+                    "metro": 2.111,
+                    "tram": 2.413,
+                    "train": 14.348
+                },
+                "2049": {
+                    "bus": 11.063,
+                    "car": 69.961,
+                    "metro": 2.123,
+                    "tram": 2.426,
+                    "train": 14.428
+                },
+                "2050": {
+                    "bus": 11.058,
+                    "car": 69.86,
+                    "metro": 2.135,
+                    "tram": 2.44,
+                    "train": 14.508
+                }
+            },
+            "freight_transport": {
+                "2023": {
+                    "rail_transport": 45.023,
+                    "road_transport": 42.144,
+                    "waterways_transport": 12.832
+                },
+                "2024": {
+                    "rail_transport": 45.095,
+                    "road_transport": 42.128,
+                    "waterways_transport": 12.777
+                },
+                "2025": {
+                    "rail_transport": 45.21,
+                    "road_transport": 42.08,
+                    "waterways_transport": 12.71
+                },
+                "2026": {
+                    "rail_transport": 45.324,
+                    "road_transport": 42.033,
+                    "waterways_transport": 12.643
+                },
+                "2027": {
+                    "rail_transport": 45.437,
+                    "road_transport": 41.986,
+                    "waterways_transport": 12.577
+                },
+                "2028": {
+                    "rail_transport": 45.549,
+                    "road_transport": 41.939,
+                    "waterways_transport": 12.512
+                },
+                "2029": {
+                    "rail_transport": 45.661,
+                    "road_transport": 41.893,
+                    "waterways_transport": 12.447
+                },
+                "2030": {
+                    "rail_transport": 45.771,
+                    "road_transport": 41.847,
+                    "waterways_transport": 12.382
+                },
+                "2031": {
+                    "rail_transport": 45.921,
+                    "road_transport": 41.694,
+                    "waterways_transport": 12.386
+                },
+                "2032": {
+                    "rail_transport": 46.07,
+                    "road_transport": 41.541,
+                    "waterways_transport": 12.389
+                },
+                "2033": {
+                    "rail_transport": 46.22,
+                    "road_transport": 41.388,
+                    "waterways_transport": 12.393
+                },
+                "2034": {
+                    "rail_transport": 46.369,
+                    "road_transport": 41.235,
+                    "waterways_transport": 12.396
+                },
+                "2035": {
+                    "rail_transport": 46.519,
+                    "road_transport": 41.082,
+                    "waterways_transport": 12.399
+                },
+                "2036": {
+                    "rail_transport": 46.668,
+                    "road_transport": 40.93,
+                    "waterways_transport": 12.402
+                },
+                "2037": {
+                    "rail_transport": 46.818,
+                    "road_transport": 40.777,
+                    "waterways_transport": 12.405
+                },
+                "2038": {
+                    "rail_transport": 46.967,
+                    "road_transport": 40.625,
+                    "waterways_transport": 12.408
+                },
+                "2039": {
+                    "rail_transport": 47.117,
+                    "road_transport": 40.473,
+                    "waterways_transport": 12.41
+                },
+                "2040": {
+                    "rail_transport": 47.266,
+                    "road_transport": 40.321,
+                    "waterways_transport": 12.413
+                },
+                "2041": {
+                    "rail_transport": 47.416,
+                    "road_transport": 40.169,
+                    "waterways_transport": 12.415
+                },
+                "2042": {
+                    "rail_transport": 47.565,
+                    "road_transport": 40.018,
+                    "waterways_transport": 12.418
+                },
+                "2043": {
+                    "rail_transport": 47.714,
+                    "road_transport": 39.866,
+                    "waterways_transport": 12.42
+                },
+                "2044": {
+                    "rail_transport": 47.864,
+                    "road_transport": 39.715,
+                    "waterways_transport": 12.422
+                },
+                "2045": {
+                    "rail_transport": 48.013,
+                    "road_transport": 39.564,
+                    "waterways_transport": 12.424
+                },
+                "2046": {
+                    "rail_transport": 48.162,
+                    "road_transport": 39.413,
+                    "waterways_transport": 12.425
+                },
+                "2047": {
+                    "rail_transport": 48.311,
+                    "road_transport": 39.262,
+                    "waterways_transport": 12.427
+                },
+                "2048": {
+                    "rail_transport": 48.461,
+                    "road_transport": 39.111,
+                    "waterways_transport": 12.428
+                },
+                "2049": {
+                    "rail_transport": 48.61,
+                    "road_transport": 38.961,
+                    "waterways_transport": 12.43
+                },
+                "2050": {
+                    "rail_transport": 48.759,
+                    "road_transport": 38.81,
+                    "waterways_transport": 12.431
+                }
+            }
+        },
+        "bus_propulsion_share": {
+            "2023": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 0.38,
+                "cng": 0.5,
+                "diesel": 98.92
+            },
+            "2024": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 0.44,
+                "cng": 0.5,
+                "diesel": 98.86
+            },
+            "2025": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 0.5,
+                "cng": 0.5,
+                "diesel": 98.8
+            },
+            "2026": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 0.68,
+                "cng": 0.5,
+                "diesel": 98.62
+            },
+            "2027": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 0.86,
+                "cng": 0.5,
+                "diesel": 98.44
+            },
+            "2028": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.04,
+                "cng": 0.5,
+                "diesel": 98.26
+            },
+            "2029": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.22,
+                "cng": 0.5,
+                "diesel": 98.08
+            },
+            "2030": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.4,
+                "cng": 0.5,
+                "diesel": 97.9
+            },
+            "2031": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.46,
+                "cng": 0.5,
+                "diesel": 97.84
+            },
+            "2032": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.52,
+                "cng": 0.5,
+                "diesel": 97.78
+            },
+            "2033": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.58,
+                "cng": 0.5,
+                "diesel": 97.72
+            },
+            "2034": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.64,
+                "cng": 0.5,
+                "diesel": 97.66
+            },
+            "2035": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.7,
+                "cng": 0.5,
+                "diesel": 97.6
+            },
+            "2036": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.76,
+                "cng": 0.5,
+                "diesel": 97.54
+            },
+            "2037": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.82,
+                "cng": 0.5,
+                "diesel": 97.48
+            },
+            "2038": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.88,
+                "cng": 0.5,
+                "diesel": 97.42
+            },
+            "2039": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 1.94,
+                "cng": 0.5,
+                "diesel": 97.36
+            },
+            "2040": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.0,
+                "cng": 0.5,
+                "diesel": 97.3
+            },
+            "2041": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.04,
+                "cng": 0.5,
+                "diesel": 97.26
+            },
+            "2042": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.08,
+                "cng": 0.5,
+                "diesel": 97.22
+            },
+            "2043": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.12,
+                "cng": 0.5,
+                "diesel": 97.18
+            },
+            "2044": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.16,
+                "cng": 0.5,
+                "diesel": 97.14
+            },
+            "2045": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.2,
+                "cng": 0.5,
+                "diesel": 97.1
+            },
+            "2046": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.26,
+                "cng": 0.5,
+                "diesel": 97.04
+            },
+            "2047": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.32,
+                "cng": 0.5,
+                "diesel": 96.98
+            },
+            "2048": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.38,
+                "cng": 0.5,
+                "diesel": 96.92
+            },
+            "2049": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.44,
+                "cng": 0.5,
+                "diesel": 96.86
+            },
+            "2050": {
+                "petrol": 0.2,
+                "lpg": 0.0,
+                "electricity": 2.5,
+                "cng": 0.5,
+                "diesel": 96.8
+            }
+        },
+        "car_propulsion_share": {
+            "2023": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2024": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2025": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2026": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2027": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2028": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2029": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2030": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2031": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2032": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2033": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2034": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2035": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2036": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2037": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2038": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2039": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2040": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2041": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2042": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2043": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2044": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2045": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2046": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2047": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2048": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2049": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            },
+            "2050": {
+                "lpg": 0.0,
+                "cng": 0.089,
+                "ngv": 0.535,
+                "petrol": 71.059,
+                "p_e_hybrid": 1.504,
+                "p_e_phev": 0.322,
+                "electricity_p_e_phev": 0.322,
+                "diesel": 25.954,
+                "d_e_hybrid": 0.056,
+                "d_e_phev": 0.029,
+                "electricity_d_e_phev": 0.029,
+                "hydrogen_fuel": 0.0,
+                "bioethanol": 0.125,
+                "biodiesel": 0.0,
+                "bifuel": 0.186,
+                "other": 0.005,
+                "electricity_bev": 0.135
+            }
+        },
+        "transport_electricity_consumption": {
+            "2023": 98.065,
+            "2024": 97.084,
+            "2025": 96.113,
+            "2026": 95.152,
+            "2027": 94.201,
+            "2028": 93.259,
+            "2029": 92.326,
+            "2030": 91.403,
+            "2031": 86.376,
+            "2032": 81.625,
+            "2033": 77.136,
+            "2034": 72.893,
+            "2035": 68.884,
+            "2036": 65.095,
+            "2037": 61.515,
+            "2038": 58.132,
+            "2039": 54.935,
+            "2040": 51.913,
+            "2041": 49.058,
+            "2042": 46.36,
+            "2043": 43.81,
+            "2044": 41.4,
+            "2045": 39.123,
+            "2046": 36.972,
+            "2047": 34.938,
+            "2048": 33.017,
+            "2049": 31.201,
+            "2050": 29.485
         }
     }
 }
