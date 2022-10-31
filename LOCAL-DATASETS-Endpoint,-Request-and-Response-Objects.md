@@ -4,7 +4,6 @@
 
 ```json
 {
-{
   "local_dataset": {
     "dataset_name": "Tallinn",
     "dataset_description": "Copy of Estonia",
