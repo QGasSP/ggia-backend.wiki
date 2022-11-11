@@ -1,5 +1,5 @@
 # Endpoints
-### POST /api/v1/create/local-dataset
+### POST /api/v1/local-dataset/export
 #### Request Body /api/v1/local-dataset/export
 
 ```json
