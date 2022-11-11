@@ -1,4 +1,10 @@
 # Endpoints
+
+* [`/api/v1/local-dataset/export`](#post-apiv1local-datasetexport) -
+  [`response`](#response-apiv1local-datasetexport)
+* [`/api/v1/local-dataset/import`](#post-apiv1local-datasetimport) -
+  [`response`](#response-apiv1local-datasetimport)
+
 ### POST /api/v1/local-dataset/export
 #### Request Body /api/v1/local-dataset/export
 
@@ -1022,10 +1028,37 @@
 
 _Note: this is just dummy data._
 
-#### Response /api/v1/create/local-dataset
+#### Response /api/v1/local-dataset/export
 
 ```json
 {
     "status": "success"
 }
+```
+
+### POST /api/v1/local-dataset/import
+#### Request Body /api/v1/local-dataset/import
+
+```json
+{
+  "local_dataset": {
+    "dataset_name": "Austria"
+  }
+}
+```
+
+OR
+
+```json
+{
+  "local_dataset": {
+    "dataset_name": "Tallinn: 31.10.2022@15:17"
+  }
+}
+```
+
+#### Response /api/v1/local-dataset/import
+
+```json
+
 ```
